@@ -31,7 +31,7 @@ Or with Helm directly (images and generated secrets then come from values; see `
 
 The deployer and the product images (`dismain`, `disworker`, `flare4ui`, `seed`, `redis`, `postgres`)
 are published under `us-docker.pkg.dev/ligadata-public/ligadata-flare` with the release track tag
-(`4.1`) and the full version (`4.1.0`). Marketplace copies them to its own registry at publish time.
+(`4.1`) and the full version (`4.1.2`). Marketplace copies them to its own registry at publish time.
 
 ## Support
 
